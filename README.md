@@ -77,7 +77,16 @@ make hooks
 ├── .gitignore
 ├── .pre-commit-config.yaml
 ├── .python-version
+├── LICENSE
 ├── Makefile
 ├── pyproject.toml
 └── README.md
 ```
+
+---
+
+## License
+
+This template is released under the [MIT License](LICENSE).
+
+When you create a project from it, replace `LICENSE` and the `license` field in `pyproject.toml` with your own choice and copyright holder.
